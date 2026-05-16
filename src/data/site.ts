@@ -72,7 +72,7 @@ export const headerLogo = '/voolga/uploadfiles/image/20251111/3032d0293e3546c989
 export const footerLogo = '/voolga/uploadfiles/image/20251112/2fe3144b4ef444498eb6d7c8a7f4d466.png'
 
 export const footerDescription =
-  '通过配置驱动的源码重构，沉淀可维护的页面结构、交互逻辑与内容组织方式，方便你后续继续改版和扩展。'
+  '华泽睿孚聚焦产品开发、包装开发与生产协同，围绕品质护肤需求持续沉淀稳定、专业且具有延展性的产品服务能力。'
 
 export const navLinks: NavLink[] = [
   { label: '首页', to: '/' },
@@ -150,7 +150,7 @@ export const featuredProducts: FeatureProduct[] = [
     detailSections: [
       { title: '核心定位', description: '围绕控油净肤与肌肤状态改善场景，构建次抛精华型展示内容。' },
       { title: '适用场景', description: '适合用于局部护理、油痘肌展示与阶段性护理方案说明。' },
-      { title: '产品亮点', description: '当前先保留为源码详情卡片，后续可继续补充配方、成分与实测数据。' },
+      { title: '产品亮点', description: '可围绕核心成分、护理步骤与阶段性修护表现，补充更完整的产品亮点说明。' },
     ],
   },
   {
@@ -166,7 +166,7 @@ export const featuredProducts: FeatureProduct[] = [
     detailSections: [
       { title: '核心定位', description: '主打密集补水与舒缓修护，适合作为面膜品类详情页展示模板。' },
       { title: '适用场景', description: '围绕干燥缺水、周期护理和屏障支持等方向组织产品表达。' },
-      { title: '产品亮点', description: '图片、文案和按钮已全部切到源码层，后续可直接扩充为正式商品详情。' },
+      { title: '产品亮点', description: '可从膜布材质、精华触感与使用体验等维度，进一步完善产品展示内容。' },
     ],
   },
   {
@@ -198,7 +198,7 @@ export const featuredProducts: FeatureProduct[] = [
     detailSections: [
       { title: '核心定位', description: '偏向滋润修护和油敷护理表达，适合承接深度养护场景。' },
       { title: '适用场景', description: '可围绕干敏肌护理、屏障支持与换季养护展开内容布局。' },
-      { title: '产品亮点', description: '源码页已可直接维护图文和卡片，便于后续替换为正式商品信息。' },
+      { title: '产品亮点', description: '适合补充修护节奏、搭配建议与日常护理方式，形成更完整的消费沟通内容。' },
     ],
   },
   {
@@ -297,7 +297,7 @@ export const newsArticles: NewsArticle[] = [
     excerpt: '以校园场景传播专业修护理念，强化品牌与用户之间的高频沟通。',
     paragraphs: [
       '华泽睿孚围绕校园场景与年轻用户沟通，持续输出品牌内容与修护理念展示。',
-      '当前资讯详情页已切到纯源码数据结构，后续你可以继续替换为企业正式新闻稿、活动报道和图文素材。',
+      '该资讯页适合持续补充企业新闻稿、品牌活动报道与阶段性传播成果，形成统一的资讯展示口径。',
       '这一版先保留资讯列表、详情、前后篇导航等基础能力，方便后续继续扩展。',
     ],
   },
@@ -310,7 +310,7 @@ export const newsArticles: NewsArticle[] = [
     excerpt: '围绕新品上市与品牌联动，延展内容营销与产品种草能力。',
     paragraphs: [
       '本条资讯用于展示新品上线与传播联动类内容，可以作为品牌活动新闻模板长期复用。',
-      '页面结构已经完成本地化整理，后续只需要维护本地数据或接入你自己的 CMS 即可。',
+      '页面结构已完成整理，便于后续持续更新新品传播内容、活动回顾与品牌动态信息。',
     ],
   },
   {
@@ -322,7 +322,7 @@ export const newsArticles: NewsArticle[] = [
     excerpt: '通过品牌代言与内容矩阵协同，提升品牌声量。',
     paragraphs: [
       '品牌合作类资讯适合承接代言、联名、跨界活动和内容矩阵发布等信息。',
-      '这一版详情页以可维护的源码结构展示标题、日期、正文和前后篇跳转。',
+      '页面当前已具备标题、日期、正文与前后篇跳转等完整阅读结构，适合持续沉淀品牌内容。',
     ],
   },
   {
@@ -346,7 +346,7 @@ export const newsArticles: NewsArticle[] = [
     excerpt: '以质量体系与品牌信誉建设支撑长期增长。',
     paragraphs: [
       '质量荣誉类资讯适合集中用于企业公信力与品牌背书展示。',
-      '当前源码版资讯模块已经全部使用本地数据驱动，构建产物会明显更轻。',
+      '资讯模块当前以统一数据方式维护，便于后续集中更新品牌荣誉、活动资讯与企业公告。',
     ],
   },
 ]

@@ -67,7 +67,7 @@ function loadQuote() {
       prevClose: '--',
       volume: '--',
       amount: '--',
-      updatedAt: '待配置',
+      updatedAt: '暂未披露',
       rising: true,
     }
     return

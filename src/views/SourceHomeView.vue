@@ -292,7 +292,7 @@ onBeforeUnmount(() => {
       <section :ref="setSectionRef(3)" class="home-screen home-screen--news">
         <div class="site-container home-news">
           <div class="home-screen__header">
-            <SectionHeading eyebrow="News" title="品牌资讯" description="资讯区块按参考站的主次结构拆成左侧焦点轮播和右侧条目列表，后续方便继续改造为 CMS 模式。" />
+            <SectionHeading eyebrow="News" title="品牌资讯" description="围绕品牌动态、企业资讯与市场活动，集中呈现华泽睿孚近期重点内容与阶段成果。" />
           </div>
 
           <div class="home-news__body">
@@ -351,7 +351,7 @@ onBeforeUnmount(() => {
         <div class="site-container home-contact">
           <div class="home-contact__left">
             <div class="home-screen__header">
-              <SectionHeading eyebrow="Contact" title="联系我们" description="联系方式和在线咨询表单都已切成源码版，后续可以直接接入真实接口和校验逻辑。" />
+              <SectionHeading eyebrow="Contact" title="联系我们" description="欢迎通过电话、邮箱或在线留言与我们取得联系，我们将尽快安排专人跟进回复。" />
             </div>
 
             <div class="home-contact__list">
@@ -393,7 +393,7 @@ onBeforeUnmount(() => {
                 <textarea v-model="form.question" rows="4" placeholder="请输入您的问题" />
               </label>
               <button type="submit" class="site-button site-button-solid">提交信息</button>
-              <p v-if="submitState === 'success'" class="home-contact__success">当前为本地演示提交流程，后续可直接接入你的业务接口。</p>
+              <p v-if="submitState === 'success'" class="home-contact__success">您的信息已提交成功，我们会尽快与您联系。</p>
             </form>
           </div>
         </div>

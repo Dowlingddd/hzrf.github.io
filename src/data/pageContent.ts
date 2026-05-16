@@ -70,31 +70,31 @@ export type ShowcasePageConfig = PageFrameConfig & {
 export const productCenterPage = {
   hero: {
     title: '产品中心',
-    description: '已切换为纯源码方式维护产品频道的布局、筛选、列表与详情结构，后续可直接继续扩展数据模型。',
+    description: '聚焦产品频道的布局、筛选、列表与详情展示，便于持续完善产品矩阵与分类内容。',
     image: '/voolga/uploadfiles/web/2025/11-24/qc65dj8uauuwwxa1.png?1722430104',
   },
   filterHeading: {
     eyebrow: 'Filter',
     title: '产品筛选',
-    description: '当前先重建频道页源码结构，后续可继续沉淀分类页、详情页与检索能力。',
+    description: '可按产品定位、护理需求与使用场景进行筛选，快速查看不同系列的产品信息。',
   },
   collectionHeading: {
     eyebrow: 'Collection',
     title: '产品矩阵',
   },
   collectionDescription(count: number) {
-    return `当前共展示 ${count} 个源码产品卡片，点击后进入纯源码详情页。`
+    return `当前共展示 ${count} 个产品卡片，点击后可查看对应详情内容。`
   },
 }
 
 export const productDetailPage = {
-  fallbackDescription: '当前详情内容已转为源码结构，后续可继续拆成更细的规格、功效和适用场景模块。',
+  fallbackDescription: '可围绕产品规格、核心功效、适用场景与使用建议，进一步完善详情展示内容。',
   primaryActionLabel: '探索更多',
   backLabel: '返回产品中心',
   efficacyHeading: {
     eyebrow: 'Efficacy',
     fallbackTitle: '功效描述',
-    description: '当前已用源码结构重建功效卡片，后续可继续拆出规格、成分、问答和购买渠道。',
+    description: '从护理定位、适用场景与产品亮点三个维度，帮助用户快速了解产品特性。',
   },
   detailFallbackBreadcrumbs: [{ label: '产品中心', to: '/cpzx' }],
 }
@@ -104,7 +104,7 @@ export const newsSubNav: PageLink[] = [{ label: '资讯动态', to: '/zxdt' }]
 export const newsListPage: PageFrameConfig & { sectionHeading: PageHeadingConfig } = {
   hero: {
     title: '资讯动态',
-    description: '持续承接品牌内容、市场传播与企业动态，后续可直接接 CMS 数据源。',
+    description: '持续承接品牌内容、市场传播与企业动态，集中展示华泽睿孚近期资讯与重点动态。',
     image: '/voolga/uploadfiles/web/2026/05-06/hz3f4bfq5kugtymn.jpg?794157345',
   },
   breadcrumbs: [{ label: '首页', to: '/' }],
@@ -113,7 +113,7 @@ export const newsListPage: PageFrameConfig & { sectionHeading: PageHeadingConfig
   sectionHeading: {
     eyebrow: 'Newsroom',
     title: '资讯动态',
-    description: '列表、分页和详情路由均已切到源码层，后续只需要替换数据来源即可。',
+    description: '列表、分页与详情内容已统一整理，便于持续补充新闻稿、活动回顾与品牌故事。',
   },
 }
 
@@ -139,7 +139,7 @@ export const honorPage: PageFrameConfig & {
 } = {
   hero: {
     title: '荣誉奖项',
-    description: '奖项内容已切换为本地数据驱动，可持续维护与补充。',
+    description: '集中展示企业阶段性奖项成果、资质荣誉与品牌认可信息。',
     image: '/voolga/uploadfiles/banner/ban_about.jpg?YmFuX2Fib3V0LmpwZw==',
   },
   breadcrumbs: [
@@ -169,7 +169,7 @@ export const announcementPage: PageFrameConfig & {
 } = {
   hero: {
     title: '公司公告',
-    description: '公告数据已本地化管理，便于后续接入证券披露与内部发布流程。',
+    description: '',
     image: '/voolga/uploadfiles/banner/ban_tzzgx.jpg?YmFuX3R6emd4LmpwZw==',
   },
   breadcrumbs: [
@@ -181,7 +181,7 @@ export const announcementPage: PageFrameConfig & {
   sectionHeading: {
     eyebrow: 'IR',
     title: '公司公告',
-    description: '分类、列表和跳转链接都由本地 JSON 驱动，不再依赖旧 Vue2 页面脚本。',
+    description: '',
   },
   tableHeaders: ['公告标题', '公告分类', '公告时间', '操作'],
   actionLabels: {
@@ -207,7 +207,7 @@ export const stockPage: PageFrameConfig & {
 } = {
   hero: {
     title: '股票行情',
-    description: '行情展示已脱离原站页面脚本，改为单页源码版实现。',
+    description: '用于展示企业资本市场信息与阶段性经营关注内容，便于后续持续更新。',
     image: '/voolga/uploadfiles/banner/ban_tzzgx.jpg?YmFuX3R6emd4LmpwZw==',
   },
   breadcrumbs: [
@@ -247,7 +247,7 @@ export const cooperationPage: PageFrameConfig & {
 } = {
   hero: {
     title: '商机合作',
-    description: '表单已转为 Vue3 + TypeScript 源码实现，后续可直接对接业务系统。',
+    description: '欢迎提交合作意向，我们将根据渠道类型、经营区域与合作方向进行快速跟进。',
     image: '/voolga/uploadfiles/banner/ban_join.jpg?YmFuX2pvaW4uanBn',
   },
   breadcrumbs: [{ label: '首页', to: '/' }],
@@ -255,7 +255,7 @@ export const cooperationPage: PageFrameConfig & {
   sectionHeading: {
     eyebrow: 'Cooperation',
     title: '商机合作',
-    description: '来源、合作渠道和经营区域都已切成源码字段，旧 Element 表单已移除。',
+    description: '可围绕合作来源、渠道类型与经营区域，完整收集合作线索与业务需求。',
   },
   fields: {
     name: { label: '姓名', placeholder: '请输入姓名' },
@@ -288,7 +288,7 @@ export const cooperationPage: PageFrameConfig & {
   ],
   requiredMessage: '请完整填写必填项后再提交。',
   invalidPhoneMessage: '请输入正确的手机号码。',
-  successMessage: '已完成本地提交流程演示，后续可直接接入你的 CRM 或业务后端。',
+  successMessage: '合作信息提交成功，我们会尽快安排商务人员与您联系。',
 }
 
 export const aboutSubNav: PageLink[] = [
@@ -635,7 +635,7 @@ export const joinPage: PageFrameConfig & {
   cultureHeading: {
     eyebrow: 'Culture',
     title: '企业风采',
-    description: '手风琴、视频展示和招聘引导都已源码化，后续可继续挂接实际招聘系统或 HR 数据。',
+    description: '通过企业文化、成长支持与招聘引导，展示华泽睿孚的人才理念与团队氛围。',
   },
   cultureTitle: '在华泽睿孚，我们关心你的生活与成长',
   cultureDescription: '我们深知，安稳的生活与愉悦的心情，是追求梦想的基石，因此我们为你准备了更完整的工作与成长支持。',
@@ -690,11 +690,13 @@ export const dealerPage: SimpleContentPage = {
   sectionHeading: {
     eyebrow: 'Dealer',
     title: '经销商网络',
-    description: '该栏目当前原站内容较轻，已改成源码承载，后续你可以直接补充区域网络、授权体系或渠道地图。',
+    description: '围绕区域网络、渠道布局与合作支持，逐步展示华泽睿孚的经销体系与服务能力。',
   },
-  bodyTitle: '敬请期待',
+  bodyTitle: '渠道布局持续拓展',
   bodyParagraphs: [
-    '经销商网络栏目已完成源码接管，当前保留轻量占位结构，便于你后续继续增加区域分布、授权渠道或联络入口。',
+    '华泽睿孚正持续完善区域渠道布局，围绕重点市场推进合作网络建设与服务体系协同。',
+    '目前已逐步形成以重点城市为核心、向周边区域辐射的渠道拓展思路，兼顾品牌展示、合作支持与终端落地。',
+    '后续可结合区域分布、授权体系、渠道政策与联络方式，继续补充更完整的经销商网络信息。',
   ],
 }
 
@@ -837,9 +839,13 @@ export const legalPages: Record<'/wzsm' | '/yssm', SimpleContentPage> = {
     sectionHeading: {
       eyebrow: 'Legal',
       title: '网站声明',
-      description: '法务页面已切换到源码承载，后续可直接补充完整声明内容。',
+      description: '请在浏览与使用本网站相关内容前，仔细阅读并理解本声明所列示的使用规则与权责说明。',
     },
-    bodyParagraphs: ['网站声明'],
+    bodyParagraphs: [
+      '本网站所展示的文字、图片、视频及其他资料，仅用于企业形象展示、品牌传播与业务沟通参考，相关内容以实际业务披露及正式发布信息为准。',
+      '未经华泽睿孚书面授权，任何单位或个人不得擅自复制、转载、修改、传播或用于其他商业用途；如需合作引用，请提前与公司取得联系。',
+      '对于因网络传输、第三方链接或其他不可控因素造成的信息延迟、偏差或中断，公司将依据实际情况持续维护与更新，但不对由此产生的直接或间接损失承担额外责任。',
+    ],
   },
   '/yssm': {
     hero: {
@@ -852,8 +858,12 @@ export const legalPages: Record<'/wzsm' | '/yssm', SimpleContentPage> = {
     sectionHeading: {
       eyebrow: 'Privacy',
       title: '隐私声明',
-      description: '法务页面已切换到源码承载，后续可直接补充完整隐私条款。',
+      description: '我们重视用户信息与隐私保护，并将依据合法、正当、必要原则处理相关数据。',
     },
-    bodyParagraphs: ['隐私声明'],
+    bodyParagraphs: [
+      '当您通过本网站提交姓名、电话、邮箱、公司名称或其他业务咨询信息时，这些资料仅用于合作沟通、需求跟进与客户服务，不会被用于与业务无关的用途。',
+      '华泽睿孚将采取合理的管理与技术措施保护信息安全，防止数据被未经授权访问、披露、篡改或丢失。',
+      '如您希望查询、更正或删除已提交的信息，可通过网站公示的联系方式与我们取得联系，我们将在合理范围内尽快处理。',
+    ],
   },
 }

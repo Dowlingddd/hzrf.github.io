@@ -28,7 +28,7 @@ import { contactItems, footerDescription, footerLogo, navLinks, siteName } from 
 
     <div class="site-container site-footer__bottom">
       <span>Copyright © {{ new Date().getFullYear() }} {{ siteName }}</span>
-      <span>源码化重构版本</span>
+      <span>All rights reserved</span>
     </div>
   </footer>
 </template>
