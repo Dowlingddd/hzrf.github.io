@@ -76,7 +76,7 @@ export const footerDescription =
 
 export const navLinks: NavLink[] = [
   { label: '首页', to: '/' },
-  { label: '关于华泽睿孚', to: '/ppts' },
+  { label: '111', to: '/ppts' },
   { label: '产品中心', to: '/cpzx' },
   { label: '资讯动态', to: '/zxdt' },
   { label: '创新科研', to: '/yfpt' },
